@@ -14,25 +14,6 @@
       /*overflow: hidden;*/
     }
   </style>
-  <script>
-    //var wigglingViewer = document.querySelector('#wiggling-model');
-    var wigglingViewer = document.getElementById("wiggling-model");
-    wigglingViewer.setAttribute('interaction-prompt', 'none');
-    
-    function stopWiggle() {
-      // 1000ms threshold + ~2500ms for one full wiggle cycle
-      setTimeout(() => {
-        wigglingViewer.interactionPrompt = 'none';
-        wigglingViewer.setAttribute('interaction-prompt', 'none');
-      }, 3500);
-    }
-    // Run immediately if already loaded/cached, otherwise wait for 'load'
-    if (wigglingViewer.loaded) {
-      stopWiggle();
-    } else {
-      wigglingViewer.addEventListener('load', stopWiggle);
-    }
-  </script>
 </head>
 <body style="background-color: transparent;">
   <table style="width: 100%; table-layout: fixed; border-collapse: collapse;">
@@ -46,8 +27,7 @@
           disable-zoom
           camera-controls
           camera-orbit="-150deg 130deg auto"
-          interaction-prompt="auto"
-          interaction-prompt-threshold="1000"
+          interaction-prompt="none"
           shadow-intensity="1"
           exposure="1">
         </model-viewer>
