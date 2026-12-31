@@ -17,6 +17,8 @@
   <script>
     //var wigglingViewer = document.querySelector('#wiggling-model');
     var wigglingViewer = document.getElementById("wiggling-model");
+    wigglingViewer.setAttribute('interaction-prompt', 'none');
+    
     function stopWiggle() {
       // 1000ms threshold + ~2500ms for one full wiggle cycle
       setTimeout(() => {
