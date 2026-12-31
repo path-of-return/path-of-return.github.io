@@ -15,15 +15,14 @@
     }
   </style>
   <script>
-  const viewer = document.querySelector('#wiggling-model');
-
-  // Wait for the model to finish loading
-  viewer.addEventListener('load', () => {
-    // 1000ms threshold + ~2500ms for one full wiggle cycle = 3500ms
-    setTimeout(() => {
-      viewer.setAttribute('interaction-prompt', 'none');
-    }, 3500);
-  });
+    const viewer = document.querySelector('#wiggling-model');
+    // Wait for the model to finish loading
+    viewer.addEventListener('load', () => {
+      // 1000ms threshold + ~2500ms for one full wiggle cycle = 3500ms
+      setTimeout(() => {
+        viewer.setAttribute('interaction-prompt', 'none');
+      }, 3500);
+    });
   </script>
 </head>
 <body style="background-color: transparent;">
